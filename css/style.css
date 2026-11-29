@@ -90,6 +90,41 @@ header {
     padding: 2rem 1rem;
 }
 
+/* ---------- Header ---------- */
+header {
+    background-image: url("../images/pattern.png"),
+                      linear-gradient(120deg, #0f4c81, #072642);
+    color: white;
+}
+
+header h1 {
+    color: white;                          /* beats h1 (1 point) */
+}
+
+header .tagline {
+    color: rgba(255, 255, 255, 0.85);      /* 85% white */
+}
+
+header nav a:link,
+header nav a:visited {
+    color: white;                          /* beats a:link (11 points) */
+    border-color: rgba(255, 255, 255, 0.6);
+}
+
+header nav a:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+header .btn {
+    background-color: hsl(24, 90%, 52%);
+    background-image: none;                /* prevents .btn gradient from covering orange */
+    color: #1e293b;
+}
+
+header .btn:hover {
+    background-color: hsl(24, 90%, 45%);
+}
+
 #logoCanvas,
 header img {
     display: block;
@@ -109,12 +144,19 @@ aside {
 
 aside {
     border-left: 6px solid hsl(24, 90%, 52%);
+    background-image: radial-gradient(circle at top left, #fff1e6, white 70%);
 }
 
 footer {
     text-align: center;
     padding: 1.5rem 1rem;
     margin-top: 3rem;
+    background-color: #1e293b;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+dialog::backdrop {
+    background-color: rgba(7, 38, 66, 0.6); /* blue-tinted dimming */
 }
 
 /* ---------- Headings ---------- */
@@ -171,6 +213,7 @@ nav a {
 
 .btn {
     background-color: #0f4c81;
+    background-image: linear-gradient(180deg, #0f4c81, #0a365c);
     color: white;
     font-family: inherit; /* buttons do not inherit fonts by default */
     font-size: 1rem;
@@ -214,6 +257,14 @@ video {
     display: block;
     max-width: 100%; /* never wider than the card */
     height: auto;    /* keep the proportions */
+}
+
+.card img {
+    opacity: 0.85;
+}
+
+.card:hover img {
+    opacity: 1;
 }
 
 iframe {
@@ -300,5 +351,9 @@ legend ~ label {
 
 /* ---------- Contact ---------- */
 #contact {
-    background-color: #e2e8f0;
+    background-image: linear-gradient(rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.88)),
+                      url("../images/contact-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
 }
