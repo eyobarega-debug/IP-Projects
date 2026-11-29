@@ -22,40 +22,13 @@ body {
     line-height: 1.6; /* 1.6 × the font size: easier to read */
 }
 
-h1 {
-    color: #0f4c81; /* hex */
-    font-size: 2.5rem; /* 40px */
-}
-
-h2 {
-    color: rgb(15, 76, 129); /* the same blue in RGB */
-    font-size: 1.8rem; /* about 29px */
-}
-
-h3 {
-    color: hsl(208, 79%, 28%); /* the same blue in HSL */
-    font-size: 1.2rem; /* about 19px */
+a {
+    color: #0f4c81;
+    text-decoration: none; /* removes the underline */
 }
 
 mark {
     background-color: rgba(243, 114, 22, 0.25); /* see-through orange */
-}
-
-h1 {
-    text-align: center;
-    font-weight: 700;
-    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.25);
-}
-
-h2 {
-    text-transform: uppercase;
-    letter-spacing: 2px;
-    font-weight: 600;
-}
-
-a {
-    color: #0f4c81;
-    text-decoration: none; /* removes the underline */
 }
 
 blockquote {
@@ -65,4 +38,84 @@ blockquote {
 
 code, pre {
     font-family: 'Courier New', monospace;
+}
+
+/* ---------- Headings ---------- */
+h1, h2, h3 {
+    line-height: 1.2;
+    font-weight: 600;
+}
+
+h1 {
+    color: #0f4c81; /* hex */
+    font-size: 2.5rem; /* 40px */
+    text-align: center;
+    font-weight: 700;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.25);
+}
+
+h2 {
+    color: rgb(15, 76, 129); /* the same blue in RGB */
+    font-size: 1.8rem; /* about 29px */
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+h3 {
+    color: hsl(208, 79%, 28%); /* the same blue in HSL */
+    font-size: 1.2rem; /* about 19px */
+}
+
+/* ---------- Navigation ---------- */
+/* descendant: every link inside the menu */
+nav a {
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+/* ---------- Components ---------- */
+.tagline {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #475569;
+    letter-spacing: 1px;
+}
+
+.btn {
+    background-color: #0f4c81;
+    color: white;
+    font-family: inherit; /* buttons do not inherit fonts by default */
+    font-size: 1rem;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-secondary {
+    background-color: #475569;
+}
+
+.card {
+    background-color: white;
+}
+
+/* child: only paragraphs directly inside a card */
+.card > p {
+    color: #475569;
+}
+
+/* adjacent sibling: the first paragraph after each section heading */
+h2 + p {
+    font-size: 1.1rem;
+}
+
+/* general sibling: every label after a legend in the same fieldset */
+legend ~ label {
+    font-weight: 600;
+}
+
+/* ---------- Contact ---------- */
+#contact {
+    background-color: #e2e8f0;
 }
