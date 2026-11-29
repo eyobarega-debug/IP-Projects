@@ -27,6 +27,38 @@ a {
     text-decoration: none; /* removes the underline */
 }
 
+/* ---------- Link states ---------- */
+a:link    { color: #0f4c81; }                  /* not visited yet */
+a:visited { color: #5b21b6; }                  /* already visited */
+a:hover   { color: hsl(24, 90%, 45%); text-decoration: underline; }
+a:active  { color: #b91c1c; }                  /* while the mouse button is down */
+
+/* ---------- Link icons ---------- */
+a[href^="https"]::after {
+    content: " ↗"; /* leaves this site */
+}
+
+a[href^="mailto"]::before {
+    content: "✉ ";
+}
+
+a[href^="tel"]::before {
+    content: "☎ ";
+}
+
+a[download]::before {
+    content: "⬇ ";
+}
+
+main a[href$=".html"]::after {
+    content: " →";
+}
+
+abbr[title] {
+    cursor: help;
+    text-decoration: underline dotted;
+}
+
 mark {
     background-color: rgba(243, 114, 22, 0.25); /* see-through orange */
 }
@@ -62,6 +94,11 @@ h2 {
     font-weight: 600;
 }
 
+h2::before {
+    content: "// ";
+    color: hsl(24, 90%, 52%); /* accent orange */
+}
+
 h3 {
     color: hsl(208, 79%, 28%); /* the same blue in HSL */
     font-size: 1.2rem; /* about 19px */
@@ -92,12 +129,29 @@ nav a {
     cursor: pointer;
 }
 
+.btn:hover {
+    background-color: #0a365c; /* darker blue */
+}
+
 .btn-secondary {
     background-color: #475569;
 }
 
+.btn-secondary:hover {
+    background-color: #334155;
+}
+
+[class*="btn"] {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
 .card {
     background-color: white;
+}
+
+.card:hover {
+    background-color: #f8fafc;
 }
 
 /* child: only paragraphs directly inside a card */
@@ -108,6 +162,32 @@ nav a {
 /* adjacent sibling: the first paragraph after each section heading */
 h2 + p {
     font-size: 1.1rem;
+}
+
+h2 + p::first-line {
+    font-weight: 600;
+}
+
+/* first step of every ordered list */
+ol li:first-child {
+    font-weight: 600;
+}
+
+/* striped table rows */
+tbody tr:nth-child(even) {
+    background-color: #e2e8f0;
+}
+
+/* ---------- Forms ---------- */
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+    border: 2px solid #0f4c81;
+    font-family: inherit;
+    font-size: 1rem;
 }
 
 /* general sibling: every label after a legend in the same fieldset */
