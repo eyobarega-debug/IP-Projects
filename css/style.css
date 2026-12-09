@@ -587,6 +587,10 @@ textarea {
     mark {
         color: var(--text);
     }
+
+    tbody tr:nth-child(even) {
+        background-color: #243246;
+    }
 }
 
 /* ---------- Lab 27: Transitions and animations ---------- */
