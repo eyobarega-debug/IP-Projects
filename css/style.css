@@ -1,15 +1,15 @@
 
 :root {
-    --primary: #1f5fa8;
-    --primary-dark: #0b2d55;
+    --primary: #0f4c81;
+    --primary-dark: #072642;
     --accent: hsl(37, 91%, 55%);
-    --text: #22313f;
-    --muted: #5a6b7d;
-    --bg: #f4f6f9;
+    --text: #1e293b;
+    --muted: #475569;
+    --bg: #f1f5f9;
     --surface: white;
     --border: #d5dde8;
     --overlay: rgba(255, 255, 255, 0.88);
-    --glow: #fff3dc;
+    --glow: #fff1e6;
     --space: 1rem;
     --radius: 0.5rem;
 }
