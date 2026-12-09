@@ -1,47 +1,33 @@
-/* ==========================================
-   Portfolio stylesheet — Eyob Arega
-   ========================================== */
 
-/* Palette
-   Primary   #0f4c81  (deep cobalt blue)
-   Dark      #1e293b  (slate text)
-   Accent    hsl(24, 90%, 52%)  (warm orange)
-   Light     #f1f5f9  (page background)
-*/
-
-/* ---------- Reset ---------- */
 * {
-    box-sizing: border-box; /* width includes padding and border */
+    box-sizing: border-box; 
 }
 
-/* ---------- Base ---------- */
+
 html {
-    font-size: 16px; /* 1rem = 16px everywhere */
+    font-size: 16px; 
 }
 
 body {
-    margin: 0; /* remove the browser's default 8px */
+    margin: 0; 
     background-color: #f1f5f9;
     color: #1e293b; /* hex */
     font-family: 'Plus Jakarta Sans', Arial, sans-serif;
     font-size: 1rem;
-    line-height: 1.6; /* 1.6 × the font size: easier to read */
+    line-height: 1.6; 
 }
 
 a {
     color: #0f4c81;
-    text-decoration: none; /* removes the underline */
+    text-decoration: none;
 }
 
-/* ---------- Link states ---------- */
-a:link    { color: #0f4c81; }                  /* not visited yet */
-a:visited { color: #5b21b6; }                  /* already visited */
+a:link    { color: #0f4c81; }                  
+a:visited { color: #5b21b6; }                  
 a:hover   { color: hsl(24, 90%, 45%); text-decoration: underline; }
-a:active  { color: #b91c1c; }                  /* while the mouse button is down */
-
-/* ---------- Link icons ---------- */
+a:active  { color: #b91c1c; }                 
 a[href^="https"]::after {
-    content: " ↗"; /* leaves this site */
+    content: " ↗"; 
 }
 
 a[href^="mailto"]::before {
@@ -66,11 +52,11 @@ abbr[title] {
 }
 
 mark {
-    background-color: rgba(243, 114, 22, 0.25); /* see-through orange */
+    background-color: rgba(243, 114, 22, 0.25); 
 }
 
 blockquote {
-    font-size: 1.2em; /* 1.2 × the size of its parent */
+    font-size: 1.2em; 
     font-style: italic;
 }
 
@@ -78,7 +64,7 @@ code, pre {
     font-family: 'Courier New', monospace;
 }
 
-/* ---------- Layout ---------- */
+
 main {
     max-width: 900px;
     margin: 0 auto;
@@ -90,7 +76,6 @@ header {
     padding: 2rem 1rem;
 }
 
-/* ---------- Header ---------- */
 header {
     background-image: url("../images/pattern.png"),
                       linear-gradient(120deg, #0f4c81, #072642);
@@ -98,16 +83,16 @@ header {
 }
 
 header h1 {
-    color: white;                          /* beats h1 (1 point) */
+    color: white;                         
 }
 
 header .tagline {
-    color: rgba(255, 255, 255, 0.85);      /* 85% white */
+    color: rgba(255, 255, 255, 0.85);      
 }
 
 nav a:link,
 nav a:visited {
-    color: white;                          /* beats a:link (11 points) */
+    color: white;                         
     border-color: rgba(255, 255, 255, 0.6);
 }
 
@@ -117,7 +102,7 @@ nav a:hover {
 
 header .btn {
     background-color: hsl(24, 90%, 52%);
-    background-image: none;                /* prevents .btn gradient from covering orange */
+    background-image: none;              
     color: #1e293b;
 }
 
@@ -133,7 +118,7 @@ header img {
 
 header img {
     border: 4px solid white;
-    border-radius: 50%; /* rounds the corners into a circle */
+    border-radius: 50%;
 }
 
 section,
@@ -156,26 +141,25 @@ footer {
 }
 
 dialog::backdrop {
-    background-color: rgba(7, 38, 66, 0.6); /* blue-tinted dimming */
+    background-color: rgba(7, 38, 66, 0.6); 
 }
 
-/* ---------- Headings ---------- */
 h1, h2, h3 {
     line-height: 1.2;
     font-weight: 600;
 }
 
 h1 {
-    color: #0f4c81; /* hex */
-    font-size: 2.5rem; /* 40px */
+    color: #0f4c81;
+    font-size: 2.5rem;
     text-align: center;
     font-weight: 700;
     text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.25);
 }
 
 h2 {
-    color: rgb(15, 76, 129); /* the same blue in RGB */
-    font-size: 1.8rem; /* about 29px */
+    color: rgb(15, 76, 129);
+    font-size: 1.8rem; 
     text-transform: uppercase;
     letter-spacing: 2px;
     font-weight: 600;
@@ -183,16 +167,14 @@ h2 {
 
 h2::before {
     content: "// ";
-    color: hsl(24, 90%, 52%); /* accent orange */
+    color: hsl(24, 90%, 52%);
 }
 
 h3 {
-    color: hsl(208, 79%, 28%); /* the same blue in HSL */
-    font-size: 1.2rem; /* about 19px */
+    color: hsl(208, 79%, 28%);
+    font-size: 1.2rem; 
 }
 
-/* ---------- Navigation ---------- */
-/* descendant: every link inside the menu */
 nav a {
     display: inline-block;
     padding: 0.5rem 1rem;
@@ -203,7 +185,6 @@ nav a {
     font-size: 0.9rem;
 }
 
-/* ---------- Components ---------- */
 .tagline {
     text-align: center;
     font-size: 1.2rem;
@@ -215,7 +196,7 @@ nav a {
     background-color: #0f4c81;
     background-image: linear-gradient(180deg, #0f4c81, #0a365c);
     color: white;
-    font-family: inherit; /* buttons do not inherit fonts by default */
+    font-family: inherit;
     font-size: 1rem;
     border: none;
     cursor: pointer;
@@ -224,7 +205,7 @@ nav a {
 }
 
 .btn:hover {
-    background-color: #0a365c; /* darker blue */
+    background-color: #0a365c;
 }
 
 .btn-secondary {
@@ -255,8 +236,8 @@ nav a {
 .card img,
 video {
     display: block;
-    max-width: 100%; /* never wider than the card */
-    height: auto;    /* keep the proportions */
+    max-width: 100%;
+    height: auto;   
 }
 
 .card img {
@@ -269,16 +250,13 @@ video {
 
 iframe {
     display: block;
-    max-width: 100%; /* no height: auto here, iframes have no natural height */
+    max-width: 100%;
     border: 0;
 }
 
-/* child: only paragraphs directly inside a card */
 .card > p {
     color: #475569;
 }
-
-/* adjacent sibling: the first paragraph after each section heading */
 h2 + p {
     font-size: 1.1rem;
 }
@@ -291,18 +269,16 @@ h2 + p::first-line {
 ol li:first-child {
     font-weight: 600;
 }
-
-/* ---------- Tables ---------- */
 table {
-    border-collapse: collapse; /* one line between cells, like cellspacing="0" */
+    border-collapse: collapse;
     margin: 1rem 0;
     background-color: white;
 }
 
 th,
 td {
-    border: 1px solid #cbd5e1; /* like border="1" */
-    padding: 0.5rem 0.75rem; /* like cellpadding */
+    border: 1px solid #cbd5e1;
+    padding: 0.5rem 0.75rem;
 }
 
 caption {
@@ -310,17 +286,13 @@ caption {
     padding: 0.5rem;
 }
 
-/* striped table rows */
 tbody tr:nth-child(even) {
     background-color: #e2e8f0;
 }
 
-/* ---------- Lists ---------- */
 ul ul {
     list-style-type: square; /* like type="square" */
 }
-
-/* ---------- Forms ---------- */
 fieldset {
     margin: 0 0 1rem;
     padding: 1rem;
@@ -343,13 +315,9 @@ label[for^="lvl"] {
     display: inline-block;
     width: 7rem;
 }
-
-/* general sibling: every label after a legend in the same fieldset */
 legend ~ label {
     font-weight: 600;
 }
-
-/* ---------- Contact ---------- */
 #contact {
     background-image: linear-gradient(rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.88)),
                       url("../images/contact-bg.jpg");
@@ -357,24 +325,22 @@ legend ~ label {
     background-position: center;
     background-attachment: fixed;
 }
-/* ==========================================
-   Chapter 3 Part II
-   ========================================== */
+/* Chapter 3 Part II */
 
-/* ---------- Lab 21: Float and overflow ---------- */
+/*Lab 21 Float and overflow */
 .screenshot {
     float: left;
     width: 45%;
-    margin: 0 1.5rem 1rem 0; /* space on the right and below, where the text is */
+    margin: 0 1.5rem 1rem 0;
 }
 
 .card h3,
 .card details {
-    clear: both; /* start below the floated image */
+    clear: both;
 }
 
 .card {
-    overflow: auto; /* the card grows to wrap around its floated image */
+    overflow: auto;
 }
 
 pre {
@@ -384,7 +350,7 @@ pre {
     overflow: auto;
 }
 
-/* ---------- Lab 22: Position, z-index, centring ---------- */
+/*Lab 22 Position z-index and centring */
 body > nav {
     position: sticky;
     top: 0;
@@ -497,4 +463,32 @@ footer p {
     display: flex;
     align-items: center;
     gap: 1rem;
+}
+
+/*Lab24 Grid*/
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.project-grid .card {
+    margin: 0; 
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 2rem;
+    row-gap: 1rem;
+}
+
+.skills-grid dl {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    column-gap: 1rem;
+}
+
+.skills-grid dd {
+    margin-left: 0;
 }
