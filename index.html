@@ -16,20 +16,22 @@
     <canvas id="logoCanvas" width="120" height="120">
         Eyob Arega logo
     </canvas>
-    <h1>Eyob Arega</h1>
     <img src="images/profile.jpg" alt="Portrait of Eyob Arega" title="Eyob Arega" width="200" height="200">
-    <p class="tagline">Software Engineering student and aspiring web developer.</p>
+    <div class="hero-text">
+        <h1>Eyob Arega</h1>
+        <p class="tagline">Software Engineering student and aspiring web developer.</p>
 
-    <button type="button" class="btn"
-    onclick="document.getElementById('hireDialog').showModal()">Hire me</button> 
-<dialog id="hireDialog"> 
-<h2>Available for internships</h2> 
-<p>I am available for internships and freelance web projects from June 2027.</p> 
-<p><a href="#contact">Send me a message</a> or <a href="files/cv.pdf" 
-download>download my CV</a>.</p> 
-<button type="button" 
-onclick="document.getElementById('hireDialog').close()">Close</button> 
-</dialog>
+        <button type="button" class="btn"
+        onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
+        <dialog id="hireDialog">
+            <h2>Available for internships</h2>
+            <p>I am available for internships and freelance web projects from June 2027.</p>
+            <p><a href="#contact">Send me a message</a> or <a href="files/cv.pdf"
+            download>download my CV</a>.</p>
+            <button type="button"
+            onclick="document.getElementById('hireDialog').close()">Close</button>
+        </dialog>
+    </div>
 </header>
     <nav>
         <a href="#about">About</a>
@@ -86,15 +88,15 @@ for i in range(3):
     <h2>Skills</h2>
 
     <h2>Skill Levels</h2> 
-<p> 
+<p class="skill-row"> 
 <label for="lvl-html">HTML</label> 
 <meter id="lvl-html" value="0.8" min="0" max="1">80%</meter> 
 </p> 
-<p> 
+<p class="skill-row"> 
 <label for="lvl-C++">C++</label> 
 <meter id="lvl-C++" value="0.7" min="0" max="1">70%</meter> 
 </p> 
-<p> 
+<p class="skill-row"> 
 <label for="lvl-js">JavaScript</label> 
 <meter id="lvl-js" value="0.7" min="0" max="1" low="0.3" high="0.7" 
 optimum="1">70%</meter> 
@@ -106,7 +108,7 @@ optimum="1">70%</meter>
     Your browser does not support the HTML canvas element.
 </canvas>
 
-<p> 
+<p class="skill-row"> 
 <label for="lvl-java">Java</label> 
 <meter id="lvl-java" value="0.5" min="0" max="1" low="0.5" high="0.5" 
 optimum="1">50%</meter> 
@@ -243,11 +245,13 @@ optimum="1">50%</meter>
     <section id="contact">
         <h2>Contact</h2>
     <p>Address:<br>Addis Ababa, <br>Ethiopia</p>
-    <p>Email: <a href="mailto:eyob.arega@aastustudent.edu.et">eyobarega.aastustudent.edu.et</a></p>
-    <p>Phone: <a href="tel:+251992320654">+251&nbsp;992&nbsp;320&nbsp;654</a></p>
-    <p>GitHub: <a href="https://github.com/eyobarega-debug">eyobarega-debug</a></p>
-    <p>LinkedIn: <a href="https://www.linkedin.com/in/eyob-arega-1b958b405/">linkedin.com/in/eyobarega</a></p>
-    <p><a href="files/cv.pdf" download>Download my <abbr title="Curriculum Vitae">CV</abbr> (PDF)</a></p>
+    <div class="contact-links">
+        <p>Email: <a href="mailto:eyob.arega@aastustudent.edu.et">eyobarega.aastustudent.edu.et</a></p>
+        <p>Phone: <a href="tel:+251992320654">+251&nbsp;992&nbsp;320&nbsp;654</a></p>
+        <p>GitHub: <a href="https://github.com/eyobarega-debug">eyobarega-debug</a></p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/eyob-arega-1b958b405/">linkedin.com/in/eyobarega</a></p>
+        <p><a href="files/cv.pdf" download>Download my <abbr title="Curriculum Vitae">CV</abbr> (PDF)</a></p>
+    </div>
 
       <h3>Where I study</h3>
 
